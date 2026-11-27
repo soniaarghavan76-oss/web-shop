@@ -15,6 +15,7 @@ def total(prices):
 # A
 
 def apply_discount(price, percent):
+    percent = min(percent, 100)
     return price * (100 - percent) / 100
 
 
