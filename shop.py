@@ -36,3 +36,10 @@ def list_names(products):
 
 def count_products(products):
     return len(products)
+
+def in_stock(stock, sku):
+    return stock.get(sku, 0) > 0
+
+def low_stock(stock, threshold=5):
+        return [sku for sku, qty in stock.items() if qty < threshold]
+
